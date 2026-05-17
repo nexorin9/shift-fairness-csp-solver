@@ -1,0 +1,40 @@
+# 科室排班公平度约束求解器 - 默认配置
+
+# 连班上限制（天）
+# 超过此值将触发公平度扣分
+max_consecutive_shifts: 5
+
+# 夜班均衡阈值（标准差）
+# 每人夜班次数的标准差超过此值将触发警告
+night_shift_balance_threshold: 3.0
+
+# 周末班均衡阈值（标准差）
+# 每人周末班次数的标准差超过此值将触发警告
+weekend_balance_threshold: 2.0
+
+# 总班次方差阈值（标准差）
+# 每人总班次数的标准差超过此值将触发警告
+shift_variance_threshold: 3.0
+
+# 预设科室配置示例
+
+# 手术室配置
+surgery:
+  max_consecutive_shifts: 3
+  night_shift_balance_threshold: 2.0
+  weekend_balance_threshold: 1.5
+  shift_variance_threshold: 2.0
+
+# 病房配置
+ward:
+  max_consecutive_shifts: 5
+  night_shift_balance_threshold: 3.0
+  weekend_balance_threshold: 2.0
+  shift_variance_threshold: 3.0
+
+# 门诊配置
+outpatient:
+  max_consecutive_shifts: 7
+  night_shift_balance_threshold: 5.0
+  weekend_balance_threshold: 3.0
+  shift_variance_threshold: 4.0
